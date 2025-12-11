@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&family=Dancing+Script:wght@400;700&display=swap');
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-sans {
+  font-family: 'Lato', sans-serif;
+}
+
+.font-accent {
+  font-family: 'Dancing Script', cursive;
+}
+
+.texture-overlay {
+  background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png');
+  mix-blend-mode: multiply;
+}
+
+.memory-card-hover {
+  transition: transform 0.3s ease;
+}
+
+.memory-card-hover:hover {
+  transform: rotate(1deg) scale(1.02);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
